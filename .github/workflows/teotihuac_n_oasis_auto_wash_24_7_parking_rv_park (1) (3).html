@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teotihuacán Oasis | Auto Wash, 24/7 Secure Parking & RV Trailer Park</title>
+  <meta name="description" content="Premier Auto Wash, 24-Hour Secure Parking Lot, and Full-Hookup RV & Trailer Park in San Juan Teotihuacán, Mexico. Free car wash with 8h+ parking!" />
+  
+  <!-- Google Fonts: Cinzel (Heritage Display) & Plus Jakarta Sans + Inter (Clean Modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              950: '#0D0C0B',
+              900: '#161412',
+              800: '#24201D',
+              700: '#36302B',
+            },
+            terracotta: {
+              50: '#FDF6F3',
+              100: '#FAEAE3',
+              500: '#C85A32',
+              600: '#B04823',
+              700: '#8F3719',
+            },
+            desert: {
+              100: '#FBF6EA',
+              300: '#EBD39C',
+              400: '#DFB868',
+              500: '#C99B3B',
+              600: '#A87D26',
+            },
+            sand: {
+              50: '#FAF8F5',
+              100: '#F3EFEA',
+              200: '#E6DFD5',
+            }
+          },
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            heading: ['Plus Jakarta Sans', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle Mesoamerican geometric step-fret border pattern */
+    .step-fret-divider {
+      background-image: linear-gradient(90deg, #C99B3B 50%, transparent 50%),
+                        linear-gradient(90deg, #C85A32 50%, transparent 50%);
+      background-size: 24px 3px, 12px 3px;
+      background-position: 0 0, 6px 3px;
+      background-repeat: repeat-x;
+      height: 6px;
+    }
+
+    /* Custom subtle glassmorphism and card hover transitions */
+    .service-card {
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+    }
+  </style>
+</head>
+<body class="bg-sand-50 text-obsidian-900 font-sans antialiased selection:bg-terracotta-500 selection:text-white">
+
+  <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+  <div class="bg-obsidian-950 text-desert-300 text-xs sm:text-sm py-2 px-4 border-b border-obsidian-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+      <div class="flex items-center justify-center sm:justify-start gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-desert-400 animate-pulse"></span>
+        <span data-i18n="top_promo" class="font-medium tracking-wide">
+          SPECIAL PERK: Complimentary Hand Car Wash included with any 8+ Hour Parking Stay!
+        </span>
+      </div>
+      <div class="flex items-center gap-4 text-sand-200/80 text-xs">
+        <span><i class="fa-solid fa-location-dot text-terracotta-500 mr-1"></i> San Juan Teotihuacán, Edo. Méx.</span>
+        <span class="hidden md:inline">|</span>
+        <span class="hidden md:inline text-desert-400 font-semibold"><i class="fa-solid fa-shield-halved mr-1"></i> 24/7 Access</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY NAVIGATION HEADER ==================== -->
+  <header class="sticky top-0 z-50 bg-obsidian-900/95 backdrop-blur-md border-b border-obsidian-800 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Logo with Custom Aztec Warrior & Twin Pyramids SVG -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-obsidian-800 to-obsidian-950 border border-desert-500/50 p-1.5 flex items-center justify-center shadow-md group-hover:border-desert-400 transition">
+            <!-- Custom SVG Emblem: Aztec Warrior Silhouette flanked by Pyramid of the Sun & Moon -->
+            <svg viewBox="0 0 120 120" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Teotihuacán Oasis Emblem">
+              <!-- Sun Halo -->
+              <circle cx="60" cy="46" r="32" fill="#C99B3B" fill-opacity="0.18" stroke="#C99B3B" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <!-- Left: Pyramid of the Sun -->
+              <path d="M6 88L24 54H38L52 88H6Z" fill="#C85A32" fill-opacity="0.85"/>
+              <path d="M14 76H46M19 65H41" stroke="#161412" stroke-width="1.5"/>
+              <!-- Right: Pyramid of the Moon -->
+              <path d="M68 88L82 58H94L114 88H68Z" fill="#B04823" fill-opacity="0.85"/>
+              <path d="M74 77H106M78 67H99" stroke="#161412" stroke-width="1.5"/>
+              <!-- Center: Stylized Aztec Eagle/Jaguar Warrior Headdress & Silhouette -->
+              <path d="M60 20L52 34L44 30L49 44L60 40L71 44L76 30L68 34L60 20Z" fill="#DFB868"/>
+              <path d="M47 45C47 38 73 38 73 45L70 57H50L47 45Z" fill="#C99B3B"/>
+              <!-- Warrior Face & Shoulders -->
+              <circle cx="60" cy="54" r="6.5" fill="#FAF8F5"/>
+              <path d="M44 88C44 73 50 64 60 64C70 64 76 73 76 88H44Z" fill="#FAF8F5"/>
+              <!-- Obsidian Spear / Shield Detail -->
+              <circle cx="60" cy="76" r="5" fill="#C85A32" stroke="#DFB868" stroke-width="1.5"/>
+              <!-- Base Horizon Line -->
+              <rect x="4" y="88" width="112" height="4" rx="2" fill="#DFB868"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-display font-bold text-lg sm:text-xl tracking-wider text-white leading-none">
+              TEOTIHUACÁN <span class="text-desert-400">OASIS</span>
+            </span>
+            <span data-i18n="brand_sub" class="block text-[11px] uppercase tracking-widest text-sand-200/75 mt-1">
+              Auto Wash • 24/7 Parking • RV Park
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-sand-200">
+          <a href="#services" data-i18n="nav_services" class="hover:text-desert-400 transition">Services</a>
+          <a href="#alliances" data-i18n="nav_alliances" class="hover:text-desert-400 transition">Local Perks</a>
+          <a href="#specs" data-i18n="nav_specs" class="hover:text-desert-400 transition">Facility Specs</a>
+          <a href="#faq" data-i18n="nav_faq" class="hover:text-desert-400 transition">FAQ</a>
+          <a href="#location" data-i18n="nav_location" class="hover:text-desert-400 transition">Location</a>
+        </nav>
+
+        <!-- Actions: Language Switcher + CTA -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Bilingual EN / ES Toggle -->
+          <button
+            id="langToggleBtn"
+            type="button"
+            onclick="toggleLanguage()"
+            aria-label="Switch Language"
+            class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-obsidian-700 text-xs font-semibold text-desert-300 transition cursor-pointer"
+          >
+            <i class="fa-solid fa-globe text-terracotta-500"></i>
+            <span id="langLabel">ESPAÑOL</span>
+          </button>
+
+          <!-- Primary CTA -->
+          <a
+            href="#reserve"
+            data-i18n="nav_reserve"
+            class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-sm font-semibold shadow-md shadow-terracotta-500/25 transition"
+          >
+            <i class="fa-solid fa-calendar-check"></i>
+            <span>Reserve Spot</span>
+          </a>
+
+          <!-- Mobile Hamburger Menu Button -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            onclick="toggleMobileMenu()"
+            aria-label="Open Navigation Menu"
+            class="lg:hidden p-2.5 rounded-xl bg-obsidian-800 text-sand-100 hover:text-desert-400 border border-obsidian-700"
+          >
+            <i id="mobileMenuIcon" class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-obsidian-900 border-t border-obsidian-800 px-4 pt-3 pb-6 space-y-2">
+      <a href="#services" onclick="closeMobileMenu()" data-i18n="nav_services" class="block px-4 py-3 rounded-xl text-sand-100 hover:bg-obsidian-800 font-medium">Services</a>
+      <a href="#alliances" onclick="closeMobileMenu()" data-i18n="nav_alliances" class="block px-4 py-3 rounded-xl text-sand-100 hover:bg-obsidian-800 font-medium">Local Perks</a>
+      <a href="#specs" onclick="closeMobileMenu()" data-i18n="nav_specs" class="block px-4 py-3 rounded-xl text-sand-100 hover:bg-obsidian-800 font-medium">Facility Specs</a>
+      <a href="#faq" onclick="closeMobileMenu()" data-i18n="nav_faq" class="block px-4 py-3 rounded-xl text-sand-100 hover:bg-obsidian-800 font-medium">FAQ</a>
+      <a href="#location" onclick="closeMobileMenu()" data-i18n="nav_location" class="block px-4 py-3 rounded-xl text-sand-100 hover:bg-obsidian-800 font-medium">Location</a>
+      <div class="pt-2">
+        <a href="#reserve" onclick="closeMobileMenu()" data-i18n="nav_reserve" class="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-terracotta-500 text-white font-semibold shadow-md">
+          <i class="fa-solid fa-calendar-check"></i>
+          <span>Reserve Weekend Spot</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="top" class="relative bg-obsidian-950 text-white overflow-hidden">
+    <!-- Subtle Warm Atmospheric Radial Gradients -->
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-terracotta-600/20 blur-3xl"></div>
+      <div class="absolute top-1/3 right-0 w-[30rem] h-[30rem] rounded-full bg-desert-500/15 blur-3xl"></div>
+      <div class="absolute bottom-0 inset-x-0 h-32 bg-gradient-to-t from-obsidian-950 to-transparent"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Hero Copy -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-obsidian-800/90 border border-desert-500/40 text-desert-300 text-xs sm:text-sm font-semibold tracking-wide">
+            <i class="fa-solid fa-sun text-desert-400"></i>
+            <span data-i18n="hero_badge">SAN JUAN TEOTIHUACÁN • CITY OF THE GODS</span>
+          </div>
+
+          <h1 data-i18n="hero_title" class="font-display text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight leading-[1.15] text-white">
+            All-In-One <span class="text-desert-400">Auto Wash</span>, 24/7 Secure Parking & <span class="text-terracotta-500">RV Trailer Park</span>
+          </h1>
+
+          <p data-i18n="hero_subtitle" class="text-base sm:text-lg text-sand-200/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Your trusted basecamp in the heart of Teotihuacán. Designed for pyramid explorers, weekend travelers, motorcycle clubs, and overland RV adventurers seeking fenced 24-hour security, grassed pitches, full utility hookups, and sparkling vehicle care.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a
+              href="#reserve"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-heading font-bold text-base shadow-xl shadow-terracotta-500/30 transition"
+            >
+              <i class="fa-solid fa-calendar-check"></i>
+              <span data-i18n="hero_cta_primary">Reserve Weekend Spot</span>
+            </a>
+            <a
+              href="#services"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-obsidian-800/90 hover:bg-obsidian-700 border border-obsidian-700 text-sand-100 font-heading font-semibold text-base transition"
+            >
+              <span data-i18n="hero_cta_secondary">Explore Services</span>
+              <i class="fa-solid fa-arrow-down text-desert-400 text-sm"></i>
+            </a>
+          </div>
+
+          <!-- Trust / Quick Highlights Strip -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-obsidian-800/90 max-w-xl mx-auto lg:mx-0">
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-desert-400">24/7</p>
+              <p data-i18n="stat_access" class="text-xs sm:text-sm text-sand-200/75">Independent Gate Access</p>
+            </div>
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-terracotta-500">FREE</p>
+              <p data-i18n="stat_wash" class="text-xs sm:text-sm text-sand-200/75">Car Wash w/ 8h+ Parking</p>
+            </div>
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-desert-400">230 m²</p>
+              <p data-i18n="stat_rv" class="text-xs sm:text-sm text-sand-200/75">Full-Hookup RV Zone</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Visual Emblem Card -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md rounded-3xl bg-gradient-to-b from-obsidian-800/90 to-obsidian-900 border border-desert-500/30 p-6 sm:p-8 shadow-2xl">
+            <!-- Decorative Corner Accents -->
+            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-desert-400 rounded-tl-md"></div>
+            <div class="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-desert-400 rounded-tr-md"></div>
+            <div class="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-desert-400 rounded-bl-md"></div>
+            <div class="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-desert-400 rounded-br-md"></div>
+
+            <!-- Large Hero Custom SVG Crest -->
+            <div class="w-48 h-48 sm:w-56 sm:h-56 mx-auto mb-5">
+              <svg viewBox="0 0 240 240" class="w-full h-full drop-shadow-lg" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Aztec Warrior and Twin Pyramids Heritage Crest">
+                <!-- Outer Aztec Calendar Ring -->
+                <circle cx="120" cy="115" r="96" stroke="#C99B3B" stroke-width="2" stroke-dasharray="6 4" opacity="0.75"/>
+                <circle cx="120" cy="115" r="84" fill="#161412" stroke="#C85A32" stroke-width="2.5"/>
+                <!-- Sun Rays -->
+                <circle cx="120" cy="96" r="46" fill="#DFB868" fill-opacity="0.14"/>
+                <path d="M120 36V48M75 55L84 63M165 55L156 63M56 96H68M172 96H184" stroke="#DFB868" stroke-width="2.5" stroke-linecap="round"/>
+                
+                <!-- Left: Pyramid of the Sun -->
+                <path d="M24 166L58 104H84L112 166H24Z" fill="#C85A32"/>
+                <path d="M35 148H103M44 130H95M52 114H88" stroke="#161412" stroke-width="2"/>
+                <!-- Central Stairway Sun -->
+                <path d="M64 166L68 104H74L78 166H64Z" fill="#8F3719"/>
+
+                <!-- Right: Pyramid of the Moon -->
+                <path d="M128 166L154 112H176L216 166H128Z" fill="#B04823"/>
+                <path d="M138 150H204M146 134H192M152 120H182" stroke="#161412" stroke-width="2"/>
+                <!-- Central Stairway Moon -->
+                <path d="M160 166L163 112H169L172 166H160Z" fill="#7C2D12"/>
+
+                <!-- Center: Aztec Eagle Warrior Silhouette & Ceremonial Plumes -->
+                <!-- Feathered Headdress -->
+                <path d="M120 42L108 68L92 58L101 84L120 76L139 84L148 58L132 68L120 42Z" fill="#DFB868"/>
+                <path d="M96 86C96 72 144 72 144 86L138 106H102L96 86Z" fill="#C99B3B"/>
+                <!-- Eagle Beak Visor & Warrior Profile -->
+                <circle cx="120" cy="102" r="12" fill="#FAF8F5"/>
+                <path d="M114 99H126L120 106L114 99Z" fill="#161412"/>
+                <!-- Warrior Armor & Chimalli Shield -->
+                <path d="M88 166C88 138 100 120 120 120C140 120 152 138 152 166H88Z" fill="#FAF8F5"/>
+                <circle cx="120" cy="144" r="12" fill="#C85A32" stroke="#DFB868" stroke-width="2.5"/>
+                <circle cx="120" cy="144" r="4" fill="#DFB868"/>
+
+                <!-- Ground Platform -->
+                <rect x="18" y="166" width="204" height="7" rx="3.5" fill="#DFB868"/>
+                <text x="120" y="192" text-anchor="middle" fill="#EBD39C" font-family="Cinzel, serif" font-size="11" font-weight="700" letter-spacing="3">TEOTIHUACÁN</text>
+              </svg>
+            </div>
+
+            <div class="text-center space-y-2">
+              <span class="inline-block px-3 py-1 rounded-full bg-terracotta-500/20 text-terracotta-500 text-xs font-bold uppercase tracking-wider">
+                <i class="fa-solid fa-star mr-1"></i> iOverlander & park4night Friendly
+              </span>
+              <h2 data-i18n="card_hero_title" class="font-heading font-bold text-lg text-white">
+                Safe Haven Steps from the Pyramids
+              </h2>
+              <p data-i18n="card_hero_desc" class="text-xs sm:text-sm text-sand-200/75 leading-relaxed">
+                Gated perimeter fencing, natural grassed grounds, 3.50m wide access gate, and friendly bilingual hospitality in San Juan Teotihuacán.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="step-fret-divider"></div>
+  </section>
+
+  <!-- ==================== 3 CORE PILLARS / SERVICES ==================== -->
+  <section id="services" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16 space-y-3">
+      <span data-i18n="services_kicker" class="text-terracotta-600 font-bold text-xs sm:text-sm uppercase tracking-widest">
+        Three Essential Services, One Trusted Location
+      </span>
+      <h2 data-i18n="services_title" class="font-display text-3xl sm:text-4xl font-bold text-obsidian-900">
+        Tailored for Travelers, Riders & Overlanders
+      </h2>
+      <p data-i18n="services_sub" class="text-obsidian-700 text-sm sm:text-base">
+        Whether you are exploring the Archaeological Zone for the day, riding in with your motorcycle club for the weekend, or touring Mexico in your RV, we keep your rig spotless and secure.
+      </p>
+    </div>
+
+    <!-- Interactive Filter / Highlight Tabs -->
+    <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
+      <button onclick="selectServiceAndScroll('wash')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-terracotta-50 border border-sand-200 text-obsidian-800 text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+        <i class="fa-solid fa-soap text-terracotta-500 mr-1.5"></i> <span data-i18n="tab_wash">Auto Wash</span>
+      </button>
+      <button onclick="selectServiceAndScroll('parking8h')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-terracotta-50 border border-sand-200 text-obsidian-800 text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+        <i class="fa-solid fa-square-parking text-desert-600 mr-1.5"></i> <span data-i18n="tab_parking">24/7 Parking + Free Wash</span>
+      </button>
+      <button onclick="selectServiceAndScroll('moto')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-terracotta-50 border border-sand-200 text-obsidian-800 text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+        <i class="fa-solid fa-motorcycle text-terracotta-500 mr-1.5"></i> <span data-i18n="tab_moto">Weekend Moto Clubs</span>
+      </button>
+      <button onclick="selectServiceAndScroll('rv')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-terracotta-50 border border-sand-200 text-obsidian-800 text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+        <i class="fa-solid fa-caravan text-desert-600 mr-1.5"></i> <span data-i18n="tab_rv">RV & Trailer Park</span>
+      </button>
+    </div>
+
+    <!-- 3 Pillar Cards Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      
+      <!-- PILLAR 1: PROFESSIONAL AUTO WASH -->
+      <article class="service-card bg-white rounded-3xl border border-sand-200 shadow-lg overflow-hidden flex flex-col">
+        <div class="bg-gradient-to-r from-terracotta-600 to-terracotta-500 p-6 text-white relative">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-white/15 backdrop-blur-sm flex items-center justify-center text-2xl">
+              <i class="fa-solid fa-car-side"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-obsidian-950/30 text-xs font-bold tracking-wide uppercase">
+              Autolavado
+            </span>
+          </div>
+          <h3 data-i18n="s1_title" class="font-heading text-2xl font-bold mt-4">Professional Auto Wash</h3>
+          <p data-i18n="s1_hours" class="text-terracotta-100 text-xs sm:text-sm mt-1 flex items-center gap-1.5">
+            <i class="fa-regular fa-clock"></i> Mon–Sat: 9:00 AM – 6:00 PM
+          </p>
+        </div>
+
+        <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <!-- Special Perk Banner -->
+            <div class="p-3.5 rounded-2xl bg-desert-100 border border-desert-400/50 flex items-start gap-3">
+              <i class="fa-solid fa-gift text-desert-600 text-lg mt-0.5"></i>
+              <div>
+                <p data-i18n="s1_perk_title" class="text-xs font-bold uppercase tracking-wider text-obsidian-900">Complimentary Wash Perk</p>
+                <p data-i18n="s1_perk_desc" class="text-xs text-obsidian-800 mt-0.5 leading-relaxed">
+                  Park with us for <strong>8+ hours</strong> while visiting the pyramids and receive a <strong>FREE exterior hand wash</strong>!
+                </p>
+              </div>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-obsidian-700">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-terracotta-500 mt-1"></i>
+                <span data-i18n="s1_b1">Gentle hand wash, tire dressing & interior vacuum detailing</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-terracotta-500 mt-1"></i>
+                <span data-i18n="s1_b2">Eco-friendly biodegradable soaps safe for delicate finishes & motorcycles</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-terracotta-500 mt-1"></i>
+                <span data-i18n="s1_b3">Flexible Mon–Thu hours during peak weekend group reservations</span>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            onclick="selectServiceAndScroll('wash')"
+            class="w-full py-3.5 px-4 rounded-xl bg-sand-100 hover:bg-terracotta-500 text-obsidian-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span data-i18n="s1_btn">Book Auto Wash</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </div>
+      </article>
+
+      <!-- PILLAR 2: 24-HOUR SECURE PARKING (FEATURED) -->
+      <article class="service-card bg-obsidian-900 text-white rounded-3xl border-2 border-desert-500 shadow-2xl overflow-hidden flex flex-col relative">
+        <div class="bg-gradient-to-r from-obsidian-800 to-obsidian-900 p-6 border-b border-obsidian-800">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-desert-500/20 border border-desert-500/40 text-desert-400 flex items-center justify-center text-2xl">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-desert-500 text-obsidian-950 text-xs font-extrabold tracking-wide uppercase">
+              Estacionamiento 24/7
+            </span>
+          </div>
+          <h3 data-i18n="s2_title" class="font-heading text-2xl font-bold mt-4 text-white">24-Hour Secure Parking</h3>
+          <p data-i18n="s2_hours" class="text-desert-300 text-xs sm:text-sm mt-1 flex items-center gap-1.5">
+            <i class="fa-solid fa-key"></i> 24/7 Independent Entry & Exit
+          </p>
+        </div>
+
+        <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <!-- Moto Club & Weekend Highlight -->
+            <div class="p-3.5 rounded-2xl bg-obsidian-800 border border-terracotta-500/40 flex items-start gap-3">
+              <i class="fa-solid fa-motorcycle text-terracotta-500 text-lg mt-0.5"></i>
+              <div>
+                <p data-i18n="s2_perk_title" class="text-xs font-bold uppercase tracking-wider text-desert-400">Weekend Moto Club & Tourist Pass</p>
+                <p data-i18n="s2_perk_desc" class="text-xs text-sand-200/85 mt-0.5 leading-relaxed">
+                  Dedicated <strong>Fri 6:00 PM – Sun 6:00 PM</strong> group packages for motorcycle clubs & weekend travelers.
+                </p>
+              </div>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-sand-200/90">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-desert-400 mt-1"></i>
+                <span data-i18n="s2_b1">20-vehicle capacity on clean, well-maintained natural grass grounds</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-desert-400 mt-1"></i>
+                <span data-i18n="s2_b2">Full perimeter mesh fencing with 3.50m wide commercial entrance</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-desert-400 mt-1"></i>
+                <span data-i18n="s2_b3">Minutes from Teotihuacán Archaeological Zone & local dining</span>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            onclick="selectServiceAndScroll('moto')"
+            class="w-full py-3.5 px-4 rounded-xl bg-desert-500 hover:bg-desert-400 text-obsidian-950 font-bold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-desert-500/20 cursor-pointer"
+          >
+            <span data-i18n="s2_btn">Reserve 24/7 Parking</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </div>
+      </article>
+
+      <!-- PILLAR 3: RV & TRAILER PARK -->
+      <article class="service-card bg-white rounded-3xl border border-sand-200 shadow-lg overflow-hidden flex flex-col">
+        <div class="bg-gradient-to-r from-obsidian-800 to-obsidian-700 p-6 text-white">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-2xl text-desert-400">
+              <i class="fa-solid fa-campground"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-terracotta-500 text-white text-xs font-bold tracking-wide uppercase">
+              Área de Pernocta
+            </span>
+          </div>
+          <h3 data-i18n="s3_title" class="font-heading text-2xl font-bold mt-4">RV & Trailer Park</h3>
+          <p data-i18n="s3_hours" class="text-sand-200 text-xs sm:text-sm mt-1 flex items-center gap-1.5">
+            <i class="fa-solid fa-plug-circle-bolt text-desert-400"></i> 230 m² Full-Hookup Overland Zone
+          </p>
+        </div>
+
+        <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <!-- Overlander Hookups Box -->
+            <div class="p-3.5 rounded-2xl bg-terracotta-50 border border-terracotta-500/30 flex items-start gap-3">
+              <i class="fa-solid fa-faucet-drip text-terracotta-600 text-lg mt-0.5"></i>
+              <div>
+                <p data-i18n="s3_perk_title" class="text-xs font-bold uppercase tracking-wider text-terracotta-700">Complete Utility Hookups</p>
+                <p data-i18n="s3_perk_desc" class="text-xs text-obsidian-800 mt-0.5 leading-relaxed">
+                  Includes <strong>Potable Water, Electricity & Black/Grey Water Drainage</strong> in a tranquil rear grassy enclosure.
+                </p>
+              </div>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-obsidian-700">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-terracotta-500 mt-1"></i>
+                <span data-i18n="s3_b1">Private 230 m² rear zone with soft grassed pitches & shade</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-terracotta-500 mt-1"></i>
+                <span data-i18n="s3_b2">3.50m wide gate clearance for campervans, motorhomes & trailers</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-circle-check text-terracotta-500 mt-1"></i>
+                <span data-i18n="s3_b3">Highly rated stopover for iOverlander & park4night travelers</span>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            onclick="selectServiceAndScroll('rv')"
+            class="w-full py-3.5 px-4 rounded-xl bg-sand-100 hover:bg-obsidian-900 text-obsidian-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span data-i18n="s3_btn">Book RV Overnight Pitch</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ==================== LOCAL ALLIANCES & TEOTIHUACÁN HOSPITALITY ==================== -->
+  <section id="alliances" class="bg-obsidian-900 text-white py-16 sm:py-24 relative overflow-hidden">
+    <div class="step-fret-divider absolute top-0 inset-x-0"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+        <div class="max-w-2xl space-y-3">
+          <span data-i18n="all_kicker" class="text-desert-400 font-bold text-xs sm:text-sm uppercase tracking-widest">
+            Curated Local Alliances
+          </span>
+          <h2 data-i18n="all_title" class="font-display text-3xl sm:text-4xl font-bold text-white">
+            More Than Parking — Your Gateway to Teotihuacán Culture
+          </h2>
+        </div>
+        <p data-i18n="all_sub" class="text-sand-200/80 text-sm sm:text-base max-w-md">
+          Leave your vehicle safely parked with 24-hour key access and enjoy walking-distance perks with our trusted neighborhood partners.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        
+        <!-- Alliance 1: Nightlife & Live Music (100m) -->
+        <div class="rounded-3xl bg-obsidian-800/80 border border-obsidian-700 p-6 sm:p-8 space-y-4 hover:border-desert-500/50 transition">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-terracotta-500/20 text-terracotta-500 flex items-center justify-center text-xl">
+              <i class="fa-solid fa-music"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-obsidian-950 text-desert-400 text-xs font-bold">
+              100m Walk
+            </span>
+          </div>
+          <h3 data-i18n="a1_title" class="font-heading text-xl font-bold text-white">Weekend Live Music & Nightlife</h3>
+          <p data-i18n="a1_desc" class="text-sm text-sand-200/80 leading-relaxed">
+            Just 100 meters from our gate! Enjoy vibrant weekend live music, regional gastronomy, and craft drinks without ever needing to drive. Return safely on foot at any hour with your 24/7 access.
+          </p>
+        </div>
+
+        <!-- Alliance 2: Partner Family Hotel (500m) -->
+        <div class="rounded-3xl bg-obsidian-800/80 border border-obsidian-700 p-6 sm:p-8 space-y-4 hover:border-desert-500/50 transition">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-desert-500/20 text-desert-400 flex items-center justify-center text-xl">
+              <i class="fa-solid fa-hotel"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-obsidian-950 text-desert-400 text-xs font-bold">
+              500m Away
+            </span>
+          </div>
+          <h3 data-i18n="a2_title" class="font-heading text-xl font-bold text-white">Partner Family Hotel Stay</h3>
+          <p data-i18n="a2_desc" class="text-sm text-sand-200/80 leading-relaxed">
+            Traveling with a motorcycle club or family group? Park your bikes or extra vehicles in our guarded lot and stay just 500 meters away at our partner family hotel with preferential guest referrals.
+          </p>
+        </div>
+
+        <!-- Alliance 3: Traditional Temazcal Rituals -->
+        <div class="rounded-3xl bg-obsidian-800/80 border border-obsidian-700 p-6 sm:p-8 space-y-4 hover:border-desert-500/50 transition">
+          <div class="flex items-center justify-between">
+            <div class="w-12 h-12 rounded-2xl bg-terracotta-500/20 text-terracotta-500 flex items-center justify-center text-xl">
+              <i class="fa-solid fa-fire-flame-curved"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-obsidian-950 text-desert-400 text-xs font-bold">
+              VIP Referral
+            </span>
+          </div>
+          <h3 data-i18n="a3_title" class="font-heading text-xl font-bold text-white">Authentic Ancestral Temazcal</h3>
+          <p data-i18n="a3_desc" class="text-sm text-sand-200/80 leading-relaxed">
+            Purify body and spirit after exploring the pyramids. Ask our team for priority referral access to certified local Temazcal sweat-lodge ceremonies led by traditional Teotihuacán guides.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE RESERVATION ESTIMATOR & BOOKING FORM ==================== -->
+  <section id="reserve" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="bg-white rounded-3xl border border-sand-200 shadow-2xl overflow-hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        
+        <!-- Left Info & Live Estimate Summary -->
+        <div class="lg:col-span-5 bg-obsidian-950 text-white p-8 sm:p-10 flex flex-col justify-between space-y-8 relative overflow-hidden">
+          <div class="absolute -bottom-16 -right-16 w-64 h-64 rounded-full bg-terracotta-600/20 blur-2xl pointer-events-none"></div>
+          
+          <div class="space-y-4 relative z-10">
+            <span data-i18n="res_kicker" class="inline-block px-3 py-1 rounded-full bg-desert-500/20 text-desert-400 text-xs font-bold uppercase tracking-wider">
+              Instant Spot Reservation
+            </span>
+            <h2 data-i18n="res_title" class="font-display text-2xl sm:text-3xl font-bold leading-snug">
+              Plan Your Visit & Estimate Your Stay
+            </h2>
+            <p data-i18n="res_sub" class="text-sm text-sand-200/80 leading-relaxed">
+              Select your service, vehicle type, and dates to preview estimated rates and included perks. Submit your request for instant confirmation via WhatsApp or Email.
+            </p>
+          </div>
+
+          <!-- Dynamic Estimate Card -->
+          <div class="relative z-10 rounded-2xl bg-obsidian-900 border border-desert-500/40 p-5 sm:p-6 space-y-4">
+            <div class="flex items-center justify-between border-b border-obsidian-800 pb-3">
+              <span data-i18n="est_label" class="text-xs uppercase tracking-wider text-sand-200/70 font-semibold">Estimated Total (MXN)</span>
+              <span id="estBadge" class="px-2.5 py-0.5 rounded-full bg-terracotta-500/20 text-terracotta-400 text-xs font-bold">
+                Includes Free Wash
+              </span>
+            </div>
+            
+            <div class="flex items-baseline gap-2">
+              <span id="estPrice" class="font-display text-3xl sm:text-4xl font-extrabold text-desert-400">$160 MXN</span>
+              <span id="estUnit" class="text-xs text-sand-200/70">/ stay</span>
+            </div>
+
+            <div id="estPerksList" class="space-y-2 text-xs text-sand-200/90 pt-1">
+              <!-- Populated dynamically via JS -->
+            </div>
+          </div>
+
+          <div class="relative z-10 text-xs text-sand-200/65 flex items-center gap-2">
+            <i class="fa-solid fa-circle-info text-desert-400"></i>
+            <span data-i18n="est_note">No upfront payment required to hold weekend or RV spots.</span>
+          </div>
+        </div>
+
+        <!-- Right Interactive Booking Form -->
+        <div class="lg:col-span-7 p-8 sm:p-10">
+          <form id="bookingForm" onsubmit="handleBookingSubmit(event)" class="space-y-5">
+            
+            <!-- Service Selection -->
+            <div>
+              <label for="serviceSelect" data-i18n="form_service" class="block text-sm font-bold text-obsidian-900 mb-1.5">
+                1. Choose Service / Package
+              </label>
+              <select
+                id="serviceSelect"
+                onchange="updateEstimator()"
+                class="w-full px-4 py-3.5 rounded-xl bg-sand-50 border border-sand-200 text-obsidian-900 font-medium text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500"
+              >
+                <option value="parking8h">8+ Hour Tourist Parking (Includes FREE Hand Car Wash!)</option>
+                <option value="wash">Standalone Professional Auto Wash (Mon–Sat, 9 AM – 6 PM)</option>
+                <option value="moto">Weekend Moto Club / Traveler Pass (Fri 6 PM – Sun 6 PM)</option>
+                <option value="rv">RV & Trailer Park Overnight Stay (230m² Zone + Full Hookups)</option>
+              </select>
+            </div>
+
+            <!-- Two Column: Vehicle Type & Quantity/Nights -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="vehicleType" data-i18n="form_vehicle" class="block text-sm font-bold text-obsidian-900 mb-1.5">
+                  2. Vehicle Category
+                </label>
+                <select
+                  id="vehicleType"
+                  onchange="updateEstimator()"
+                  class="w-full px-4 py-3.5 rounded-xl bg-sand-50 border border-sand-200 text-obsidian-900 font-medium text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500"
+                >
+                  <option value="sedan">Sedan / Compact Car</option>
+                  <option value="suv">SUV / Pickup Truck</option>
+                  <option value="moto">Motorcycle (Single or Group)</option>
+                  <option value="rv">Campervan / Motorhome / Trailer (&lt; 3.5m wide)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="quantityInput" id="quantityLabel" class="block text-sm font-bold text-obsidian-900 mb-1.5">
+                  3. Number of Vehicles / Nights
+                </label>
+                <input
+                  type="number"
+                  id="quantityInput"
+                  min="1"
+                  max="20"
+                  value="1"
+                  oninput="updateEstimator()"
+                  class="w-full px-4 py-3.5 rounded-xl bg-sand-50 border border-sand-200 text-obsidian-900 font-medium text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500"
+                />
+              </div>
+            </div>
+
+            <!-- Two Column: Arrival Date & Name -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="arrivalDate" data-i18n="form_date" class="block text-sm font-bold text-obsidian-900 mb-1.5">
+                  4. Arrival Date
+                </label>
+                <input
+                  type="date"
+                  id="arrivalDate"
+                  required
+                  class="w-full px-4 py-3.5 rounded-xl bg-sand-50 border border-sand-200 text-obsidian-900 font-medium text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500"
+                />
+              </div>
+
+              <div>
+                <label for="guestName" data-i18n="form_name" class="block text-sm font-bold text-obsidian-900 mb-1.5">
+                  5. Full Name / Moto Club Name
+                </label>
+                <input
+                  type="text"
+                  id="guestName"
+                  required
+                  placeholder="e.g., Alex Rivera / Azteca Riders"
+                  class="w-full px-4 py-3.5 rounded-xl bg-sand-50 border border-sand-200 text-obsidian-900 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500"
+                />
+              </div>
+            </div>
+
+            <!-- Contact Phone / WhatsApp & Optional Add-ons -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="guestPhone" data-i18n="form_phone" class="block text-sm font-bold text-obsidian-900 mb-1.5">
+                  6. WhatsApp or Phone Number
+                </label>
+                <input
+                  type="tel"
+                  id="guestPhone"
+                  required
+                  placeholder="+52 55 1234 5678"
+                  class="w-full px-4 py-3.5 rounded-xl bg-sand-50 border border-sand-200 text-obsidian-900 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500"
+                />
+              </div>
+
+              <div>
+                <label for="allianceInterest" data-i18n="form_alliance" class="block text-sm font-bold text-obsidian-900 mb-1.5">
+                  7. Local Alliance Perk (Optional)
+                </label>
+                <select
+                  id="allianceInterest"
+                  class="w-full px-4 py-3.5 rounded-xl bg-sand-50 border border-sand-200 text-obsidian-900 font-medium text-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500"
+                >
+                  <option value="none">None / Parking & Wash Only</option>
+                  <option value="hotel">Partner Family Hotel Info (500m)</option>
+                  <option value="temazcal">Authentic Temazcal Session Referral</option>
+                  <option value="nightlife">Weekend Live Music Spot Info (100m)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Submit Buttons -->
+            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+              <button
+                type="submit"
+                class="flex-1 py-4 px-6 rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-heading font-bold text-sm sm:text-base shadow-lg shadow-terracotta-500/25 transition flex items-center justify-center gap-2 cursor-pointer"
+              >
+                <i class="fa-solid fa-check-circle"></i>
+                <span data-i18n="form_submit">Confirm Reservation Request</span>
+              </button>
+
+              <button
+                type="button"
+                onclick="sendViaWhatsApp()"
+                class="py-4 px-5 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-heading font-bold text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer"
+              >
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>WhatsApp</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Instant Confirmation Message Box (Replaces alert) -->
+          <div id="confirmationBox" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-950 space-y-2">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2 font-bold text-emerald-800">
+                <i class="fa-solid fa-circle-check text-xl text-emerald-600"></i>
+                <span data-i18n="conf_title">Reservation Request Received!</span>
+              </div>
+              <button onclick="document.getElementById('confirmationBox').classList.add('hidden')" class="text-emerald-700 hover:text-emerald-950 text-sm">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+            <p id="confirmationDetails" class="text-xs sm:text-sm text-emerald-900 leading-relaxed"></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FACILITY SPECS & INTERACTIVE FAQ ==================== -->
+  <section id="specs" class="bg-sand-100 py-16 sm:py-24 border-y border-sand-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Left: Facility Specifications Grid -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="space-y-2">
+            <span data-i18n="spec_kicker" class="text-terracotta-600 font-bold text-xs uppercase tracking-widest">
+              Lot Dimensions & Infrastructure
+            </span>
+            <h2 data-i18n="spec_title" class="font-display text-2xl sm:text-3xl font-bold text-obsidian-900">
+              Built for Easy Access & Peace of Mind
+            </h2>
+            <p data-i18n="spec_sub" class="text-sm text-obsidian-700">
+              Every detail of our commercial lot in San Juan Teotihuacán is engineered for safety, cleanliness, and hassle-free maneuvering.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-white p-5 rounded-2xl border border-sand-200 shadow-sm space-y-1.5">
+              <div class="text-terracotta-500 text-xl"><i class="fa-solid fa-arrows-left-right-to-line"></i></div>
+              <h3 data-i18n="sp1_t" class="font-heading font-bold text-base text-obsidian-900">3.50m Entrance Gate</h3>
+              <p data-i18n="sp1_d" class="text-xs text-obsidian-700 leading-relaxed">Wide commercial entry accommodates SUVs, wide-handlebar touring bikes, campervans, and travel trailers.</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border border-sand-200 shadow-sm space-y-1.5">
+              <div class="text-desert-600 text-xl"><i class="fa-solid fa-seedling"></i></div>
+              <h3 data-i18n="sp2_t" class="font-heading font-bold text-base text-obsidian-900">100% Grassed Surface</h3>
+              <p data-i18n="sp2_d" class="text-xs text-obsidian-700 leading-relaxed">Clean, mud-free grassed grounds across both the 20-car lot and the 230 m² RV overnight zone.</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border border-sand-200 shadow-sm space-y-1.5">
+              <div class="text-terracotta-500 text-xl"><i class="fa-solid fa-faucet"></i></div>
+              <h3 data-i18n="sp3_t" class="font-heading font-bold text-base text-obsidian-900">Full RV Utility Hookups</h3>
+              <p data-i18n="sp3_d" class="text-xs text-obsidian-700 leading-relaxed">Dedicated water connections, 110V electrical outlets, and sanitary drainage inside our 230 m² rear zone.</p>
+            </div>
+
+            <div class="bg-white p-5 rounded-2xl border border-sand-200 shadow-sm space-y-1.5">
+              <div class="text-desert-600 text-xl"><i class="fa-solid fa-user-shield"></i></div>
+              <h3 data-i18n="sp4_t" class="font-heading font-bold text-base text-obsidian-900">Fenced 24/7 Security</h3>
+              <p data-i18n="sp4_d" class="text-xs text-obsidian-700 leading-relaxed">Full perimeter mesh fencing, night lighting, and independent 24-hour entry/exit access for registered guests.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Accordion FAQ -->
+        <div id="faq" class="lg:col-span-6 space-y-6">
+          <div class="space-y-2">
+            <span data-i18n="faq_kicker" class="text-terracotta-600 font-bold text-xs uppercase tracking-widest">
+              Traveler Questions
+            </span>
+            <h2 data-i18n="faq_title" class="font-display text-2xl sm:text-3xl font-bold text-obsidian-900">
+              Frequently Asked Questions
+            </h2>
+          </div>
+
+          <div class="space-y-3" id="faqContainer">
+            <!-- FAQ Item 1 -->
+            <div class="bg-white rounded-2xl border border-sand-200 overflow-hidden">
+              <button type="button" onclick="toggleFaq(0)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-heading font-bold text-sm sm:text-base text-obsidian-900 cursor-pointer">
+                <span data-i18n="q1">How does the FREE Car Wash with 8-hour parking work?</span>
+                <i id="faq-icon-0" class="fa-solid fa-chevron-down text-terracotta-500 transition-transform"></i>
+              </button>
+              <div id="faq-ans-0" class="px-5 pb-4 text-xs sm:text-sm text-obsidian-700 leading-relaxed">
+                <p data-i18n="a1">When you park your car or SUV with us for 8 hours or longer (for example, while touring the Teotihuacán Archaeological Zone), our detailing team performs a complimentary exterior hand wash before you return—at zero extra cost.</p>
+              </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="bg-white rounded-2xl border border-sand-200 overflow-hidden">
+              <button type="button" onclick="toggleFaq(1)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-heading font-bold text-sm sm:text-base text-obsidian-900 cursor-pointer">
+                <span data-i18n="q2">What is included in the Weekend Motorcycle Club package?</span>
+                <i id="faq-icon-1" class="fa-solid fa-chevron-down text-terracotta-500 transition-transform"></i>
+              </button>
+              <div id="faq-ans-1" class="hidden px-5 pb-4 text-xs sm:text-sm text-obsidian-700 leading-relaxed">
+                <p data-i18n="a2">Our Weekend Moto Pass runs from Friday 6:00 PM to Sunday 6:00 PM with 24-hour independent gate access. You can safely park your bikes inside our fenced lot, walk 500m to our partner family hotel, or walk 100m to weekend live music spots.</p>
+              </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="bg-white rounded-2xl border border-sand-200 overflow-hidden">
+              <button type="button" onclick="toggleFaq(2)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-heading font-bold text-sm sm:text-base text-obsidian-900 cursor-pointer">
+                <span data-i18n="q3">Can large motorhomes or travel trailers fit in the RV Park?</span>
+                <i id="faq-icon-2" class="fa-solid fa-chevron-down text-terracotta-500 transition-transform"></i>
+              </button>
+              <div id="faq-ans-2" class="hidden px-5 pb-4 text-xs sm:text-sm text-obsidian-700 leading-relaxed">
+                <p data-i18n="a3">Yes! Our main entrance gate is 3.50 meters wide, leading to a dedicated 230 m² grassed rear zone equipped with water, electricity, and drainage hookups. We welcome campervans, Class B/C motorhomes, and overland rigs.</p>
+              </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="bg-white rounded-2xl border border-sand-200 overflow-hidden">
+              <button type="button" onclick="toggleFaq(3)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-heading font-bold text-sm sm:text-base text-obsidian-900 cursor-pointer">
+                <span data-i18n="q4">Can I enter or leave the parking lot late at night?</span>
+                <i id="faq-icon-3" class="fa-solid fa-chevron-down text-terracotta-500 transition-transform"></i>
+              </button>
+              <div id="faq-ans-3" class="hidden px-5 pb-4 text-xs sm:text-sm text-obsidian-700 leading-relaxed">
+                <p data-i18n="a4">Absolutely. Registered parking and RV guests receive independent 24-hour access so you can catch sunrise hot-air balloon flights or enjoy evening dining in San Juan Teotihuacán on your own schedule.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOCATION & PROXIMITY MAP CARD ==================== -->
+  <section id="location" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="rounded-3xl bg-obsidian-900 text-white overflow-hidden shadow-2xl border border-obsidian-800 grid grid-cols-1 lg:grid-cols-12">
+      
+      <!-- Left Contact & Proximity Details -->
+      <div class="lg:col-span-5 p-8 sm:p-10 space-y-6 flex flex-col justify-between">
+        <div class="space-y-4">
+          <span data-i18n="loc_kicker" class="text-desert-400 font-bold text-xs uppercase tracking-widest">
+            Prime Strategic Location
+          </span>
+          <h2 data-i18n="loc_title" class="font-display text-2xl sm:text-3xl font-bold">
+            San Juan Teotihuacán, State of Mexico
+          </h2>
+          <p data-i18n="loc_sub" class="text-sm text-sand-200/80 leading-relaxed">
+            Conveniently situated near the Teotihuacán Archaeological Zone, surrounded by local hospitality, restaurants, and cultural experiences.
+          </p>
+
+          <!-- Proximity Distances -->
+          <div class="space-y-3 pt-2">
+            <div class="flex items-center gap-3 text-sm">
+              <span class="w-8 h-8 rounded-lg bg-terracotta-500/20 text-terracotta-500 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-music"></i>
+              </span>
+              <span data-i18n="dist_1"><strong>100m</strong> — Weekend Live Music & Nightlife</span>
+            </div>
+            <div class="flex items-center gap-3 text-sm">
+              <span class="w-8 h-8 rounded-lg bg-desert-500/20 text-desert-400 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-bed"></i>
+              </span>
+              <span data-i18n="dist_2"><strong>500m</strong> — Partner Family Hotel</span>
+            </div>
+            <div class="flex items-center gap-3 text-sm">
+              <span class="w-8 h-8 rounded-lg bg-terracotta-500/20 text-terracotta-500 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-landmark"></i>
+              </span>
+              <span data-i18n="dist_3"><strong>5 mins</strong> — Pyramid of the Sun & Moon Gates</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-obsidian-800 space-y-3">
+          <div class="flex items-center gap-3 text-xs sm:text-sm text-sand-200">
+            <i class="fa-regular fa-clock text-desert-400"></i>
+            <span data-i18n="loc_hours">Parking & RV: <strong>Open 24/7</strong> | Auto Wash: <strong>Mon–Sat 9am–6pm</strong></span>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a
+              href="https://maps.google.com/?q=San+Juan+Teotihuacan,+State+of+Mexico"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-desert-500 hover:bg-desert-400 text-obsidian-950 font-bold text-xs sm:text-sm transition"
+            >
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              <span data-i18n="btn_directions">Open in Google Maps</span>
+            </a>
+            <button
+              type="button"
+              onclick="copyCoordinates()"
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-obsidian-700 text-sand-100 font-semibold text-xs sm:text-sm transition cursor-pointer"
+            >
+              <i class="fa-regular fa-copy text-desert-400"></i>
+              <span id="copyCoordLabel">19.6861° N, 98.8716° W</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Interactive Visual Stylized Map Illustration -->
+      <div class="lg:col-span-7 bg-obsidian-800 relative min-h-[320px] sm:min-h-[400px] p-6 sm:p-8 flex items-center justify-center">
+        <!-- Custom Stylized Area Map SVG showing proximity to Pyramids, Hotel, and Nightlife -->
+        <svg viewBox="0 0 600 360" class="w-full h-full max-h-[360px] rounded-2xl bg-obsidian-950 border border-obsidian-700 shadow-inner" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="San Juan Teotihuacán Proximity Map">
+          <!-- Subtle Topographic Grid -->
+          <path d="M0 60H600M0 120H600M0 180H600M0 240H600M0 300H600M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360" stroke="#24201D" stroke-width="1"/>
+          
+          <!-- Main Avenues / Roads -->
+          <path d="M-10 270C140 250 260 220 610 180" stroke="#36302B" stroke-width="18" stroke-linecap="round"/>
+          <path d="M-10 270C140 250 260 220 610 180" stroke="#DFB868" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.5"/>
+          <path d="M290 360L330 40" stroke="#36302B" stroke-width="14"/>
+
+          <!-- Archaeological Zone Highlight (Top Right) -->
+          <rect x="405" y="25" width="170" height="105" rx="16" fill="#C85A32" fill-opacity="0.15" stroke="#C85A32" stroke-dasharray="4 4"/>
+          <path d="M445 95L468 58H488L512 95H445Z" fill="#C85A32"/>
+          <path d="M518 95L534 68H548L564 95H518Z" fill="#B04823"/>
+          <text x="490" y="114" text-anchor="middle" fill="#EBD39C" font-family="Inter, sans-serif" font-size="11" font-weight="700">TEOTIHUACÁN PYRAMIDS</text>
+
+          <!-- Partner Family Hotel Pin (500m) -->
+          <circle cx="155" cy="145" r="22" fill="#C99B3B" fill-opacity="0.18"/>
+          <circle cx="155" cy="145" r="7" fill="#DFB868"/>
+          <rect x="75" y="102" width="160" height="28" rx="8" fill="#161412" stroke="#DFB868" stroke-width="1"/>
+          <text x="155" y="120" text-anchor="middle" fill="#FAF8F5" font-family="Inter, sans-serif" font-size="10" font-weight="600">Partner Hotel (500m)</text>
+
+          <!-- Weekend Nightlife / Live Music Pin (100m) -->
+          <circle cx="385" cy="245" r="20" fill="#C85A32" fill-opacity="0.22"/>
+          <circle cx="385" cy="245" r="7" fill="#C85A32"/>
+          <rect x="315" y="268" width="155" height="28" rx="8" fill="#161412" stroke="#C85A32" stroke-width="1"/>
+          <text x="392" y="286" text-anchor="middle" fill="#FAF8F5" font-family="Inter, sans-serif" font-size="10" font-weight="600">Live Music & Dining (100m)</text>
+
+          <!-- MAIN HUB: TEOTIHUACÁN OASIS -->
+          <circle cx="305" cy="215" r="36" fill="#DFB868" fill-opacity="0.22"/>
+          <circle cx="305" cy="215" r="14" fill="#C85A32" stroke="#FAF8F5" stroke-width="3"/>
+          <rect x="195" y="162" width="220" height="34" rx="10" fill="#C85A32"/>
+          <text x="305" y="183" text-anchor="middle" fill="#FFFFFF" font-family="Cinzel, serif" font-size="11" font-weight="800">TEOTIHUACÁN OASIS HUB</text>
+        </svg>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian-950 text-sand-200/75 border-t border-obsidian-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left">
+          <p class="font-display font-bold text-lg text-white tracking-wider">
+            TEOTIHUACÁN <span class="text-desert-400">OASIS</span>
+          </p>
+          <p data-i18n="footer_tag" class="text-xs text-sand-200/60 mt-1">
+            Auto Wash • 24-Hour Secure Parking • Full-Hookup RV & Trailer Park — San Juan Teotihuacán, México.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-6 text-xs font-medium">
+          <a href="#services" data-i18n="nav_services" class="hover:text-desert-400 transition">Services</a>
+          <a href="#alliances" data-i18n="nav_alliances" class="hover:text-desert-400 transition">Local Perks</a>
+          <a href="#specs" data-i18n="nav_specs" class="hover:text-desert-400 transition">Specs</a>
+          <a href="#reserve" data-i18n="nav_reserve" class="hover:text-desert-400 transition">Reserve</a>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-obsidian-800/80 flex flex-col sm:flex-row items-center justify-between text-xs text-sand-200/50 gap-2">
+        <p>© 2026 Teotihuacán Oasis. All rights reserved.</p>
+        <p>San Juan Teotihuacán, Estado de México • iOverlander & park4night Welcome</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT: BILINGUAL ENGINE, ESTIMATOR & INTERACTIONS ==================== -->
+  <script>
+    // Current language state ('en' or 'es')
+    let currentLang = 'en';
+
+    // Bilingual Dictionary (English & Spanish)
+    const translations = {
+      en: {
+        top_promo: "SPECIAL PERK: Complimentary Hand Car Wash included with any 8+ Hour Parking Stay!",
+        brand_sub: "Auto Wash • 24/7 Parking • RV Park",
+        nav_services: "Services",
+        nav_alliances: "Local Perks",
+        nav_specs: "Facility Specs",
+        nav_faq: "FAQ",
+        nav_location: "Location",
+        nav_reserve: "Reserve Spot",
+        hero_badge: "SAN JUAN TEOTIHUACÁN • CITY OF THE GODS",
+        hero_title: 'All-In-One <span class="text-desert-400">Auto Wash</span>, 24/7 Secure Parking & <span class="text-terracotta-500">RV Trailer Park</span>',
+        hero_subtitle: "Your trusted basecamp in the heart of Teotihuacán. Designed for pyramid explorers, weekend travelers, motorcycle clubs, and overland RV adventurers seeking fenced 24-hour security, grassed pitches, full utility hookups, and sparkling vehicle care.",
+        hero_cta_primary: "Reserve Weekend Spot",
+        hero_cta_secondary: "Explore Services",
+        stat_access: "Independent Gate Access",
+        stat_wash: "Car Wash w/ 8h+ Parking",
+        stat_rv: "Full-Hookup RV Zone",
+        card_hero_title: "Safe Haven Steps from the Pyramids",
+        card_hero_desc: "Gated perimeter fencing, natural grassed grounds, 3.50m wide access gate, and friendly bilingual hospitality in San Juan Teotihuacán.",
+        services_kicker: "Three Essential Services, One Trusted Location",
+        services_title: "Tailored for Travelers, Riders & Overlanders",
+        services_sub: "Whether you are exploring the Archaeological Zone for the day, riding in with your motorcycle club for the weekend, or touring Mexico in your RV, we keep your rig spotless and secure.",
+        tab_wash: "Auto Wash",
+        tab_parking: "24/7 Parking + Free Wash",
+        tab_moto: "Weekend Moto Clubs",
+        tab_rv: "RV & Trailer Park",
+        s1_title: "Professional Auto Wash",
+        s1_hours: "Mon–Sat: 9:00 AM – 6:00 PM",
+        s1_perk_title: "Complimentary Wash Perk",
+        s1_perk_desc: "Park with us for <strong>8+ hours</strong> while visiting the pyramids and receive a <strong>FREE exterior hand wash</strong>!",
+        s1_b1: "Gentle hand wash, tire dressing & interior vacuum detailing",
+        s1_b2: "Eco-friendly biodegradable soaps safe for delicate finishes & motorcycles",
+        s1_b3: "Flexible Mon–Thu hours during peak weekend group reservations",
+        s1_btn: "Book Auto Wash",
+        s2_title: "24-Hour Secure Parking",
+        s2_hours: "24/7 Independent Entry & Exit",
+        s2_perk_title: "Weekend Moto Club & Tourist Pass",
+        s2_perk_desc: "Dedicated <strong>Fri 6:00 PM – Sun 6:00 PM</strong> group packages for motorcycle clubs & weekend travelers.",
+        s2_b1: "20-vehicle capacity on clean, well-maintained natural grass grounds",
+        s2_b2: "Full perimeter mesh fencing with 3.50m wide commercial entrance",
+        s2_b3: "Minutes from Teotihuacán Archaeological Zone & local dining",
+        s2_btn: "Reserve 24/7 Parking",
+        s3_title: "RV & Trailer Park",
+        s3_hours: "230 m² Full-Hookup Overland Zone",
+        s3_perk_title: "Complete Utility Hookups",
+        s3_perk_desc: "Includes <strong>Potable Water, Electricity & Black/Grey Water Drainage</strong> in a tranquil rear grassy enclosure.",
+        s3_b1: "Private 230 m² rear zone with soft grassed pitches & shade",
+        s3_b2: "3.50m wide gate clearance for campervans, motorhomes & trailers",
+        s3_b3: "Highly rated stopover for iOverlander & park4night travelers",
+        s3_btn: "Book RV Overnight Pitch",
+        all_kicker: "Curated Local Alliances",
+        all_title: "More Than Parking — Your Gateway to Teotihuacán Culture",
+        all_sub: "Leave your vehicle safely parked with 24-hour key access and enjoy walking-distance perks with our trusted neighborhood partners.",
+        a1_title: "Weekend Live Music & Nightlife",
+        a1_desc: "Just 100 meters from our gate! Enjoy vibrant weekend live music, regional gastronomy, and craft drinks without ever needing to drive. Return safely on foot at any hour with your 24/7 access.",
+        a2_title: "Partner Family Hotel Stay",
+        a2_desc: "Traveling with a motorcycle club or family group? Park your bikes or extra vehicles in our guarded lot and stay just 500 meters away at our partner family hotel with preferential guest referrals.",
+        a3_title: "Authentic Ancestral Temazcal",
+        a3_desc: "Purify body and spirit after exploring the pyramids. Ask our team for priority referral access to certified local Temazcal sweat-lodge ceremonies led by traditional Teotihuacán guides.",
+        res_kicker: "Instant Spot Reservation",
+        res_title: "Plan Your Visit & Estimate Your Stay",
+        res_sub: "Select your service, vehicle type, and dates to preview estimated rates and included perks. Submit your request for instant confirmation via WhatsApp or Email.",
+        est_label: "Estimated Total (MXN)",
+        est_note: "No upfront payment required to hold weekend or RV spots.",
+        form_service: "1. Choose Service / Package",
+        form_vehicle: "2. Vehicle Category",
+        form_date: "4. Arrival Date",
+        form_name: "5. Full Name / Moto Club Name",
+        form_phone: "6. WhatsApp or Phone Number",
+        form_alliance: "7. Local Alliance Perk (Optional)",
+        form_submit: "Confirm Reservation Request",
+        conf_title: "Reservation Request Received!",
+        spec_kicker: "Lot Dimensions & Infrastructure",
+        spec_title: "Built for Easy Access & Peace of Mind",
+        spec_sub: "Every detail of our commercial lot in San Juan Teotihuacán is engineered for safety, cleanliness, and hassle-free maneuvering.",
+        sp1_t: "3.50m Entrance Gate",
+        sp1_d: "Wide commercial entry accommodates SUVs, wide-handlebar touring bikes, campervans, and travel trailers.",
+        sp2_t: "100% Grassed Surface",
+        sp2_d: "Clean, mud-free grassed grounds across both the 20-car lot and the 230 m² RV overnight zone.",
+        sp3_t: "Full RV Utility Hookups",
+        sp3_d: "Dedicated water connections, 110V electrical outlets, and sanitary drainage inside our 230 m² rear zone.",
+        sp4_t: "Fenced 24/7 Security",
+        sp4_d: "Full perimeter mesh fencing, night lighting, and independent 24-hour entry/exit access for registered guests.",
+        faq_kicker: "Traveler Questions",
+        faq_title: "Frequently Asked Questions",
+        q1: "How does the FREE Car Wash with 8-hour parking work?",
+        a1: "When you park your car or SUV with us for 8 hours or longer (for example, while touring the Teotihuacán Archaeological Zone), our detailing team performs a complimentary exterior hand wash before you return—at zero extra cost.",
+        q2: "What is included in the Weekend Motorcycle Club package?",
+        a2: "Our Weekend Moto Pass runs from Friday 6:00 PM to Sunday 6:00 PM with 24-hour independent gate access. You can safely park your bikes inside our fenced lot, walk 500m to our partner family hotel, or walk 100m to weekend live music spots.",
+        q3: "Can large motorhomes or travel trailers fit in the RV Park?",
+        a3: "Yes! Our main entrance gate is 3.50 meters wide, leading to a dedicated 230 m² grassed rear zone equipped with water, electricity, and drainage hookups. We welcome campervans, Class B/C motorhomes, and overland rigs.",
+        q4: "Can I enter or leave the parking lot late at night?",
+        a4: "Absolutely. Registered parking and RV guests receive independent 24-hour access so you can catch sunrise hot-air balloon flights or enjoy evening dining in San Juan Teotihuacán on your own schedule.",
+        loc_kicker: "Prime Strategic Location",
+        loc_title: "San Juan Teotihuacán, State of Mexico",
+        loc_sub: "Conveniently situated near the Teotihuacán Archaeological Zone, surrounded by local hospitality, restaurants, and cultural experiences.",
+        dist_1: "<strong>100m</strong> — Weekend Live Music & Nightlife",
+        dist_2: "<strong>500m</strong> — Partner Family Hotel",
+        dist_3: "<strong>5 mins</strong> — Pyramid of the Sun & Moon Gates",
+        loc_hours: "Parking & RV: <strong>Open 24/7</strong> | Auto Wash: <strong>Mon–Sat 9am–6pm</strong>",
+        btn_directions: "Open in Google Maps",
+        footer_tag: "Auto Wash • 24-Hour Secure Parking • Full-Hookup RV & Trailer Park — San Juan Teotihuacán, México."
+      },
+      es: {
+        top_promo: "PROMOCIÓN ESPECIAL: ¡Lavado de Auto GRATIS incluido en estancias de estacionamiento de 8+ horas!",
+        brand_sub: "Autolavado • Pensión 24/7 • Trailer Park",
+        nav_services: "Servicios",
+        nav_alliances: "Alianzas Locales",
+        nav_specs: "Instalaciones",
+        nav_faq: "Preguntas",
+        nav_location: "Ubicación",
+        nav_reserve: "Reservar Lugar",
+        hero_badge: "SAN JUAN TEOTIHUACÁN • CIUDAD DE LOS DIOSES",
+        hero_title: '<span class="text-desert-400">Autolavado</span>, Estacionamiento Seguro 24/7 y <span class="text-terracotta-500">Trailer Park</span>',
+        hero_subtitle: "Tu punto de partida seguro en el corazón de Teotihuacán. Ideal para turistas, viajeros de fin de semana, motoclubs y aventureros en RV/camper que buscan seguridad enmallada las 24 horas, áreas empastadas, todos los servicios y cuidado impecable para su vehículo.",
+        hero_cta_primary: "Reservar Fin de Semana",
+        hero_cta_secondary: "Explorar Servicios",
+        stat_access: "Acceso Independiente",
+        stat_wash: "Lavado Gratis (8h+ Pensión)",
+        stat_rv: "Zona RV con Servicios",
+        card_hero_title: "Refugio Seguro a Minutos de las Pirámides",
+        card_hero_desc: "Terreno bardeado y enmallado, suelo empastado, portón amplio de 3.50m y atención bilingüe en San Juan Teotihuacán.",
+        services_kicker: "Tres Servicios Esenciales en un Solo Lugar",
+        services_title: "Diseñado para Turistas, Motoclubs y Overlanders",
+        services_sub: "Ya sea que visites la Zona Arqueológica por el día, ruedes con tu motoclub el fin de semana o viajes por México en casa rodante, cuidamos tu vehículo con excelencia.",
+        tab_wash: "Autolavado",
+        tab_parking: "Pensión 24/7 + Lavado Gratis",
+        tab_moto: "Motoclubs Fin de Semana",
+        tab_rv: "RV y Trailer Park",
+        s1_title: "Autolavado Profesional",
+        s1_hours: "Lun–Sáb: 9:00 AM – 6:00 PM",
+        s1_perk_title: "Beneficio de Lavado Cortesía",
+        s1_perk_desc: "¡Deja tu auto en pensión por <strong>8 horas o más</strong> mientras visitas las pirámides y recibe un <strong>lavado exterior GRATIS</strong>!",
+        s1_b1: "Lavado a mano cuidadoso, abrillantado de llantas y aspirado interior",
+        s1_b2: "Productos biodegradables seguros para pintura automotriz y motocicletas",
+        s1_b3: "Horario flexible Lun–Jue durante reservas grupales de fin de semana",
+        s1_btn: "Agendar Autolavado",
+        s2_title: "Estacionamiento Seguro 24/7",
+        s2_hours: "Entrada y Salida Independiente 24/7",
+        s2_perk_title: "Paquete Fin de Semana Motoclubs y Turistas",
+        s2_perk_desc: "Paquetes especiales de <strong>Viernes 6:00 PM – Domingo 6:00 PM</strong> para motoclubs y visitantes.",
+        s2_b1: "Capacidad para 20 vehículos sobre terreno empastado limpio y nivelado",
+        s2_b2: "Perímetro totalmente enmallado con acceso comercial de 3.50m de ancho",
+        s2_b3: "A pocos minutos de la Zona Arqueológica de Teotihuacán y restaurantes",
+        s2_btn: "Reservar Estacionamiento",
+        s3_title: "RV y Trailer Park",
+        s3_hours: "Área de Pernocta de 230 m²",
+        s3_perk_title: "Conexiones Completas de Servicios",
+        s3_perk_desc: "Incluye tomas de <strong>Agua Potable, Electricidad y Drenaje</strong> en una zona trasera privada y empastada.",
+        s3_b1: "Zona trasera exclusiva de 230 m² con espacios empastados y tranquilidad",
+        s3_b2: "Portón de 3.50m de ancho ideal para campers, motorhomes y remolques",
+        s3_b3: "Parada recomendada por viajeros de iOverlander y park4night",
+        s3_btn: "Reservar Espacio RV",
+        all_kicker: "Alianzas Locales Exclusivas",
+        all_title: "Más que Estacionamiento — Tu Conexión con Teotihuacán",
+        all_sub: "Deja tu vehículo resguardado con acceso las 24 horas y disfruta beneficios a pasos de distancia con nuestros aliados locales.",
+        a1_title: "Música en Vivo y Vida Nocturna",
+        a1_desc: "¡A solo 100 metros de nuestra entrada! Disfruta música en vivo los fines de semana, gastronomía local y bebidas sin necesidad de manejar. Regresa caminando a cualquier hora.",
+        a2_title: "Hotel Familiar Aliado",
+        a2_desc: "¿Viajas con tu motoclub o en familia? Resguarda tus motos o autos con nosotros y hospédate a solo 500 metros en nuestro hotel familiar aliado con atención preferencial.",
+        a3_title: "Temazcal Ancestral Auténtico",
+        a3_desc: "Renueva cuerpo y espíritu después de recorrer las pirámides. Solicita nuestro pase de referencia con guías tradicionales certificados de Temazcal en Teotihuacán.",
+        res_kicker: "Reservación Rápida",
+        res_title: "Cotiza tu Estancia y Asegura tu Lugar",
+        res_sub: "Selecciona el servicio, tipo de vehículo y fecha para calcular tu tarifa estimada y beneficios incluidos. Confirma al instante por formulario o WhatsApp.",
+        est_label: "Total Estimado (MXN)",
+        est_note: "No requiere pago anticipado para apartar lugares de fin de semana o RV.",
+        form_service: "1. Elige Servicio / Paquete",
+        form_vehicle: "2. Tipo de Vehículo",
+        form_date: "4. Fecha de Llegada",
+        form_name: "5. Nombre Completo / Motoclub",
+        form_phone: "6. Teléfono o WhatsApp",
+        form_alliance: "7. Alianza Local de Interés (Opcional)",
+        form_submit: "Confirmar Solicitud de Reserva",
+        conf_title: "¡Solicitud de Reservación Recibida!",
+        spec_kicker: "Dimensiones e Infraestructura",
+        spec_title: "Diseñado para Fácil Acceso y Tranquilidad",
+        spec_sub: "Cada detalle de nuestro predio comercial en San Juan Teotihuacán está pensado para maniobrar con comodidad y seguridad.",
+        sp1_t: "Portón de 3.50m de Ancho",
+        sp1_d: "Entrada comercial amplia para camionetas SUV, motocicletas touring, campers y remolques.",
+        sp2_t: "Superficie 100% Empastada",
+        sp2_d: "Terreno limpio libre de lodo tanto en el área de 20 autos como en la zona de pernocta de 230 m².",
+        sp3_t: "Servicios Completos para RV",
+        sp3_d: "Conexiones de agua, electricidad de 110V y drenaje sanitario en nuestra área trasera de 230 m².",
+        sp4_t: "Seguridad Enmallada 24/7",
+        sp4_d: "Perímetro cerrado con malla ciclónica, iluminación nocturna y acceso independiente las 24 horas.",
+        faq_kicker: "Dudas Frecuentes",
+        faq_title: "Preguntas Frecuentes",
+        q1: "¿Cómo funciona el Lavado de Auto GRATIS con 8 horas de estacionamiento?",
+        a1: "Al dejar tu auto o camioneta por 8 horas o más (por ejemplo, mientras recorres la Zona Arqueológica de Teotihuacán), realizamos un lavado exterior a mano de cortesía antes de tu regreso, sin costo adicional.",
+        q2: "¿Qué incluye el paquete de Fin de Semana para Motoclubs?",
+        a2: "Nuestro Pase Fin de Semana aplica de Viernes 6:00 PM a Domingo 6:00 PM con acceso independiente 24/7. Puedes dejar tus motos seguras en el predio empastado y caminar 500m al hotel aliado o 100m a los bares con música en vivo.",
+        q3: "¿Caben motorhomes o remolques grandes en el Trailer Park?",
+        a3: "¡Sí! Nuestro acceso principal mide 3.50 metros de ancho y conduce a una zona empastada trasera de 230 m² con tomas de agua, luz y drenaje. Recibimos campervans, motorhomes y casas rodantes.",
+        q4: "¿Puedo entrar o salir del estacionamiento durante la madrugada?",
+        a4: "Por supuesto. Los huéspedes registrados de pensión y RV cuentan con acceso independiente las 24 horas para vuelos en globo al amanecer o cenas nocturnas en San Juan Teotihuacán.",
+        loc_kicker: "Ubicación Estratégica",
+        loc_title: "San Juan Teotihuacán, Estado de México",
+        loc_sub: "Ubicados a pocos minutos de la Zona Arqueológica de Teotihuacán, rodeados de hospitalidad local, restaurantes y experiencias culturales.",
+        dist_1: "<strong>100m</strong> — Música en Vivo y Vida Nocturna",
+        dist_2: "<strong>500m</strong> — Hotel Familiar Aliado",
+        dist_3: "<strong>5 mins</strong> — Accesos a Pirámides del Sol y la Luna",
+        loc_hours: "Pensión y RV: <strong>Abierto 24/7</strong> | Autolavado: <strong>Lun–Sáb 9am–6pm</strong>",
+        btn_directions: "Abrir en Google Maps",
+        footer_tag: "Autolavado • Estacionamiento Seguro 24/7 • RV y Trailer Park — San Juan Teotihuacán, México."
+      }
+    };
+
+    // Toggle EN / ES Language
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'es' : 'en';
+      document.getElementById('langLabel').textContent = currentLang === 'en' ? 'ESPAÑOL' : 'ENGLISH';
+      document.documentElement.lang = currentLang;
+
+      const dict = translations[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.innerHTML = dict[key];
+        }
+      });
+
+      updateEstimator();
+    }
+
+    // Mobile Menu Toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const icon = document.getElementById('mobileMenuIcon');
+      menu.classList.toggle('hidden');
+      if (menu.classList.contains('hidden')) {
+        icon.classList.remove('fa-xmark');
+        icon.classList.add('fa-bars');
+      } else {
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-xmark');
+      }
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobileMenu').classList.add('hidden');
+      document.getElementById('mobileMenuIcon').classList.remove('fa-xmark');
+      document.getElementById('mobileMenuIcon').classList.add('fa-bars');
+    }
+
+    // FAQ Accordion Toggle
+    function toggleFaq(index) {
+      const ans = document.getElementById(`faq-ans-${index}`);
+      const icon = document.getElementById(`faq-icon-${index}`);
+      ans.classList.toggle('hidden');
+      icon.classList.toggle('rotate-180');
+    }
+
+    // Select service from cards and smooth scroll to reservation estimator
+    function selectServiceAndScroll(serviceKey) {
+      const select = document.getElementById('serviceSelect');
+      const vehicleSelect = document.getElementById('vehicleType');
+      select.value = serviceKey;
+
+      if (serviceKey === 'moto') {
+        vehicleSelect.value = 'moto';
+      } else if (serviceKey === 'rv') {
+        vehicleSelect.value = 'rv';
+      } else if (vehicleSelect.value === 'rv') {
+        vehicleSelect.value = 'sedan';
+      }
+
+      updateEstimator();
+      document.getElementById('reserve').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Live Reservation Pricing & Perks Estimator
+    function updateEstimator() {
+      const service = document.getElementById('serviceSelect').value;
+      const vehicle = document.getElementById('vehicleType').value;
+      const qty = Math.max(1, parseInt(document.getElementById('quantityInput').value) || 1);
+
+      let basePrice = 160;
+      let unitText = currentLang === 'en' ? '/ stay' : '/ estancia';
+      let badgeText = '';
+      let perks = [];
+
+      if (service === 'wash') {
+        basePrice = vehicle === 'suv' ? 140 : (vehicle === 'moto' ? 80 : (vehicle === 'rv' ? 280 : 110));
+        unitText = currentLang === 'en' ? `for ${qty} vehicle(s)` : `por ${qty} vehículo(s)`;
+        badgeText = currentLang === 'en' ? 'Hand Wash & Detail' : 'Lavado a Mano';
+        perks = currentLang === 'en'
+          ? ['Exterior hand wash + tire shine + interior vacuum', 'Mon–Sat 9:00 AM – 6:00 PM service window']
+          : ['Lavado exterior a mano + llantas + aspirado interior', 'Horario Lun–Sáb 9:00 AM – 6:00 PM'];
+      } else if (service === 'parking8h') {
+        basePrice = vehicle === 'suv' ? 180 : (vehicle === 'moto' ? 100 : 160);
+        unitText = currentLang === 'en' ? `for ${qty} vehicle(s) (8h+)` : `por ${qty} vehículo(s) (8h+)`;
+        badgeText = currentLang === 'en' ? 'FREE Car Wash Included!' : '¡Lavado GRATIS Incluido!';
+        perks = currentLang === 'en'
+          ? ['Complimentary exterior hand wash included!', 'Fenced 24/7 grassed parking near Pyramids']
+          : ['¡Lavado exterior a mano de cortesía incluido!', 'Estacionamiento empastado y enmallado 24/7'];
+      } else if (service === 'moto') {
+        basePrice = vehicle === 'moto' ? 250 : 350;
+        unitText = currentLang === 'en' ? `Fri 6PM–Sun 6PM (${qty} unit)` : `Vie 6PM–Dom 6PM (${qty} unidad)`;
+        badgeText = currentLang === 'en' ? 'Weekend 24/7 Pass' : 'Pase Fin de Semana 24/7';
+        perks = currentLang === 'en'
+          ? ['24-hour independent key/gate access all weekend', '100m to live music • 500m to partner family hotel']
+          : ['Acceso independiente las 24h todo el fin de semana', 'A 100m música en vivo • A 500m hotel aliado'];
+      } else if (service === 'rv') {
+        basePrice = 380;
+        unitText = currentLang === 'en' ? `for ${qty} night(s)` : `por ${qty} noche(s)`;
+        badgeText = currentLang === 'en' ? 'Full Hookups (230m²)' : 'Servicios Completos (230m²)';
+        perks = currentLang === 'en'
+          ? ['Water, 110V electricity & drainage hookups included', '3.50m wide gate + private grassed rear zone']
+          : ['Incluye agua, electricidad 110V y drenaje', 'Portón de 3.50m + zona trasera empastada'];
+      }
+
+      const total = basePrice * qty;
+      document.getElementById('estPrice').textContent = `$${total.toLocaleString()} MXN`;
+      document.getElementById('estUnit').textContent = unitText;
+      document.getElementById('estBadge').textContent = badgeText;
+
+      const perksContainer = document.getElementById('estPerksList');
+      perksContainer.innerHTML = perks.map(p => `
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-check text-desert-400"></i>
+          <span>${p}</span>
+        </div>
+      `).join('');
+    }
+
+    // Handle Form Submission with Friendly In-Page Confirmation
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      const serviceText = document.getElementById('serviceSelect').selectedOptions[0].text;
+      const date = document.getElementById('arrivalDate').value;
+      const name = document.getElementById('guestName').value;
+      const total = document.getElementById('estPrice').textContent;
+
+      const box = document.getElementById('confirmationBox');
+      const details = document.getElementById('confirmationDetails');
+
+      if (currentLang === 'en') {
+        details.innerHTML = `Thank you, <strong>${name}</strong>! Your request for <strong>${serviceText}</strong> on <strong>${date}</strong> (Estimated: <strong>${total}</strong>) has been logged. Our Teotihuacán team will confirm your gate code and spot shortly.`;
+      } else {
+        details.innerHTML = `¡Gracias, <strong>${name}</strong>! Tu solicitud para <strong>${serviceText}</strong> el día <strong>${date}</strong> (Estimado: <strong>${total}</strong>) ha sido registrada. Nuestro equipo en Teotihuacán confirmará tu espacio y acceso a la brevedad.`;
+      }
+
+      box.classList.remove('hidden');
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // Pre-fill WhatsApp Reservation Message
+    function sendViaWhatsApp() {
+      const serviceText = document.getElementById('serviceSelect').selectedOptions[0].text;
+      const date = document.getElementById('arrivalDate').value || 'Upcoming Visit';
+      const name = document.getElementById('guestName').value || 'Guest';
+      const total = document.getElementById('estPrice').textContent;
+
+      const msg = encodeURIComponent(
+        `Hello Teotihuacán Oasis! I would like to reserve a spot:\n• Name: ${name}\n• Service: ${serviceText}\n• Date: ${date}\n• Estimated Total: ${total}`
+      );
+      window.open(`https://wa.me/525500000000?text=${msg}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Copy GPS Coordinates using document.execCommand('copy') for iframe compatibility
+    function copyCoordinates() {
+      const coords = "19.6861, -98.8716";
+      const tempInput = document.createElement("input");
+      tempInput.value = coords;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand("copy");
+      document.body.removeChild(tempInput);
+
+      const label = document.getElementById('copyCoordLabel');
+      const original = label.textContent;
+      label.textContent = currentLang === 'en' ? 'GPS Copied!' : '¡GPS Copiado!';
+      setTimeout(() => {
+        label.textContent = original;
+      }, 2200);
+    }
+
+    // Initialize default date to tomorrow & render initial estimator state
+    window.addEventListener('DOMContentLoaded', () => {
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      document.getElementById('arrivalDate').value = tomorrow.toISOString().split('T')[0];
+      updateEstimator();
+    });
+  </script>
+</body>
+</html>
